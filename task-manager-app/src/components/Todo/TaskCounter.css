@@ -1,0 +1,9 @@
+.task-counter {
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 2px solid #e5e7eb;
+
+  font-size: 14px;
+  font-weight: 500;
+  color: #6b7280;
+}

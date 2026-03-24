@@ -1,0 +1,73 @@
+.task-item li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  background: #f9fafb;
+  padding: 14px;
+  margin-bottom: 10px;
+  border-radius: 12px;
+
+  transition: 0.2s;
+}
+
+.task-item li:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.08);
+}
+
+.completed {
+  opacity: 0.6;
+}
+
+.completed .task-text{
+  text-decoration: line-through;
+  color: #9ca3af;
+}
+
+.task-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.task-text {
+  font-size: 15px;
+}
+
+.task-date {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.overdue {
+  border-right: 6px solid #ef4444;
+}
+
+.due-soon {
+  border-right: 6px solid #f59e0b;
+}
+
+.due-today {
+  border-right: 6px solid #10b981;
+}
+
+.normal {
+  border-right: 6px solid transparent;
+}
+
+.overdue .task-date {
+  color: #ef4444;
+}
+
+.due-soon .task-date {
+  color: #f59e0b;
+}
+
+.due-today .task-date {
+  color: #10b981;
+}
+
+.normal .task-date {
+  color: #6b7280;
+}
